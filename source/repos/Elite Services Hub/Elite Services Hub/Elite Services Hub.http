@@ -1,0 +1,6 @@
+@Elite_Services_Hub_HostAddress = http://localhost:5242
+
+GET {{Elite_Services_Hub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
